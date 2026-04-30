@@ -1,0 +1,191 @@
+{
+  "main": {
+    "id": "8922f2ea360bd030",
+    "type": "split",
+    "children": [
+      {
+        "id": "3563e04afcaa89ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "115295f9376f5aa5",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "未命名.base",
+                "viewName": "表格"
+              },
+              "icon": "lucide-table",
+              "title": "未命名"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6a5739060e793cdf",
+    "type": "split",
+    "children": [
+      {
+        "id": "70eba5bd6fd86e00",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "08c4801c7286898a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "9c1b8dd7d2af54ef",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "6802baa0a8f1b244",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "454a11ac95f7d92e",
+    "type": "split",
+    "children": [
+      {
+        "id": "68f34edb3675f6b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c19017002acdb6a8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Clippings/《网络安全应急响应技术实战指南》学习笔记（上）.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "《网络安全应急响应技术实战指南》学习笔记（上） 的反向链接列表"
+            }
+          },
+          {
+            "id": "aa68c9e88393f63a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Clippings/《网络安全应急响应技术实战指南》学习笔记（上）.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "《网络安全应急响应技术实战指南》学习笔记（上） 的出链列表"
+            }
+          },
+          {
+            "id": "257a3a94612fc9de",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "616acb9534aa610b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "ed7ab223c3db3ab3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Clippings/《网络安全应急响应技术实战指南》学习笔记（上）.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "《网络安全应急响应技术实战指南》学习笔记（上） 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "115295f9376f5aa5",
+  "lastOpenFiles": [
+    "未命名.base",
+    "Clippings/《网络安全应急响应技术实战指南》学习笔记（上）.md",
+    "Clippings"
+  ]
+}
